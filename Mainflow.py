@@ -21,10 +21,10 @@ bc['outlet'].thermal.backflow_total_temperature = 394.15
 solver.settings.solution.initialization.hybrid_initialize()
 
 # Iterate & save control
-save_every = 10
-total_iters = 10
+save_every = 1000
+total_iters = 1000
 
-for p3 in [-10000, -20000]:
+for p3 in [-100000, -200000]:
      bc['outlet'].momentum.gauge_pressure = p3
 
 #Initialize and solve
